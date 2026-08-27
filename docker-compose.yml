@@ -1,0 +1,9 @@
+services:
+  alert-bridge:
+    build: .
+    container_name: zabbix-prometheus-alert-bridge
+    ports:
+      - "5000:5000"
+    env_file:
+      - .env
+    restart: unless-stopped

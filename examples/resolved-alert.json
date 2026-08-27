@@ -1,0 +1,21 @@
+{
+  "version": "4",
+  "status": "resolved",
+  "alerts": [
+    {
+      "status": "resolved",
+      "labels": {
+        "alertname": "DemoHighCPU",
+        "severity": "warning",
+        "instance": "demo-server-01",
+        "job": "demo-application"
+      },
+      "annotations": {
+        "summary": "Demo server CPU usage is high",
+        "description": "CPU usage has returned below the demonstration threshold."
+      },
+      "startsAt": "2026-08-27T10:00:00Z",
+      "endsAt": "2026-08-27T10:12:00Z"
+    }
+  ]
+}
