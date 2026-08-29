@@ -8,7 +8,7 @@ The project receives Alertmanager webhook notifications, validates their structu
 
 ## Current status
 
-### Phase 1 — Webhook foundation
+### Webhook foundation
 
 - Flask application
 - Health endpoint
